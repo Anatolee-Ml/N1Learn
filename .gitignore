@@ -1,0 +1,28 @@
+﻿__pycache__/
+*.py[cod]
+*$py.class
+
+.env
+.venv/
+venv/
+
+# Local model/server notes and private machine paths
+VLMs.txt
+
+# Runtime data and participant records
+data/*.json
+data/users/*
+!data/.gitkeep
+!data/users/.gitkeep
+
+# Uploaded learning artifacts and exported experiment data
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
